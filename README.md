@@ -13,10 +13,8 @@ Software developer from Ankara, Türkiye. I build an umrah trip planner and a ze
 - **NASA Space Apps Challenge Istanbul 2026: 11th place.** With my team I built [Abandoned but not Forgotten](https://abandoned-but-not-forgotten-theta.vercel.app), a 3D journey to the machines humanity left on the Moon and Mars.
 - **ChatGPT x Y Combinator Hackathon, 2026: 5th place**, among 100 selected participants in Türkiye. With my team I built an AI sales agent and [Rehearsal Room](https://agyionlabs-rehearsal-room.vercel.app), where 1,000 fictional personas react to an event invitation.
 
-## Tennis
-
-- **3rd place at an international tennis tournament in Antalya, Türkiye.**
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/muhammed-musab-g%C3%BCldemir-b08626451/)
+
+I also play tennis: 3rd place at an international tournament in Antalya.
